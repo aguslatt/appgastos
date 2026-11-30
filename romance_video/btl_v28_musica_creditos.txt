@@ -2,3 +2,5 @@ Musica de romance_btl_v28 (licencia Creative Commons Atribucion 4.0, incompetech
 A: "Happy Alley" - Kevin MacLeod
 B: "Montauk Point" - Kevin MacLeod
 Ambas ajustadas a 120 BPM. Hay que mencionar al autor en los creditos.
+
+romance_btl_v29_murga: ritmo armado con golpes reales de bombo, platillos y redoblante de la biblioteca de samples de la Philharmonia Orchestra (uso libre).
