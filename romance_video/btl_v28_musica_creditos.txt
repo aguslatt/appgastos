@@ -4,3 +4,5 @@ B: "Montauk Point" - Kevin MacLeod
 Ambas ajustadas a 120 BPM. Hay que mencionar al autor en los creditos.
 
 romance_btl_v29_murga: ritmo armado con golpes reales de bombo, platillos y redoblante de la biblioteca de samples de la Philharmonia Orchestra (uso libre).
+
+romance_btl_v30_palmas: percusion con palmas armada con grabaciones reales: palmas y chasquidos de freesound.org (dominio publico, CC0) y percusion de la biblioteca de samples de la Philharmonia Orchestra (uso libre).
